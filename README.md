@@ -20,7 +20,7 @@
 
 ###
 
-<h3 align="left">Meu nome é Gabriel, sou técnico em Desenvolvimento de Sistemas e estou cursando Tecnólogo em Análise e Desenvolvimento de Sistemas na FATEC, em São Paulo. Este repositório tem como objetivo apresentar a mim e no que ando trabalhando. Adoro fazer network e conhecer novas pessoas, então, sinta-se livre pra me contatar!</h3>
+<h3 align="left">Meu nome é Gabriel, sou técnico em Desenvolvimento de Sistemas pela ETEC e Tecnólogo em Análise e Desenvolvimento de Sistemas pela FATEC, em São Paulo. Este repositório tem como objetivo apresentar a mim e no que ando trabalhando. Adoro fazer network e conhecer novas pessoas, então, sinta-se livre pra me contatar!</h3>
 
 ###
 
